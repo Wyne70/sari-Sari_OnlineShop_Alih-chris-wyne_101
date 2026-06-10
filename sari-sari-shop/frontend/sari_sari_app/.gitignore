@@ -1,0 +1,65 @@
+# Flutter/Dart
+.dart_tool/
+.packages/
+build/
+flutter_*.png
+*.iml
+*.lock
+*.log
+*.aab
+*.apk
+*.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.env
+
+# Android
+android/.gradle/
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# iOS
+ios/.symlinks/
+ios/Pods/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+
+# Web
+web/*.dill
+web/*.js.deps
+web/*.js.map
+
+# Linux
+linux/flutter/ephemeral/
+
+# MacOS
+macos/Flutter/GeneratedPluginRegistrant.swift
+
+# Windows
+windows/flutter/ephemeral/
+
+# Testing
+coverage/
+test/.test_coverage.dart
+
+# IDE
+.vscode/
+.idea/
+
+# Backend
+backend/node_modules/
+backend/uploads/
+backend/*.db
+backend/*.log
+
+# Sensitive info
+*.pem
+*.key
+*.crt
+secrets.json
+.env

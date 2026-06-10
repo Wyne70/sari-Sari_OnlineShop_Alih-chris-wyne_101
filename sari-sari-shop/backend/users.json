@@ -1,0 +1,29 @@
+[
+  {
+    "id": "e2688fdd-a928-47be-82d3-e0e689535f02",
+    "email": "buyer@test.com",
+    "password_hash": "$2b$10$qdCv9BrbH4SZQk0PMhCCMOAL50LIVwLfaEg1DqHRpzX2Aq2kYfldu",
+    "first_name": "Juan",
+    "last_name": "Dela Cruz",
+    "role": "buyer",
+    "created_at": "2026-05-31T18:16:55.221Z"
+  },
+  {
+    "id": "373e96b0-3749-4c20-9440-2c9fed97c6d4",
+    "email": "sala@gmail.com",
+    "password_hash": "$2b$10$e2OI6Y8MXFyggpVXcnvI5u4nYdyGI4Vzbw8EwAA/MgGmwV1rIDjsq",
+    "first_name": "sala",
+    "last_name": "sualden",
+    "role": "owner",
+    "created_at": "2026-05-31T18:26:08.420Z"
+  },
+  {
+    "id": "2ee499b6-c747-49c4-b075-4553b3ebcba0",
+    "email": "erwyne@gmail.com",
+    "password_hash": "$2b$10$IBabNbyDMmOAcgrWzOpnnu4VDjqYHS2EqD5ni3q3BoJeGI1/JZlD6",
+    "first_name": "erwyne",
+    "last_name": "pogi",
+    "role": "owner",
+    "created_at": "2026-06-01T17:44:56.801Z"
+  }
+]

@@ -1,0 +1,55 @@
+name: sari_sari_app
+description: A Sari-Sari Online Shop Application for community stores
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI & Core
+  provider: ^6.1.1
+  intl: ^0.18.1
+  shared_preferences: ^2.2.2
+  google_fonts: ^6.2.1
+  
+  # Database
+  sqflite: ^2.3.0
+  sqflite_common_ffi: ^2.3.0
+  path: ^1.9.0
+  mongo_dart: ^0.9.0
+  flutter_dotenv: ^5.1.0
+  
+  # Image & File
+  image_picker: ^1.0.7
+  
+  # Network
+  http: ^1.2.0
+  
+  # Utilities
+  path_provider: ^2.1.1
+  
+  # Connectivity
+  connectivity_plus: ^6.0.3
+  
+  # Cupertino Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+# The following section is specific to Flutter packages
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - .env
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+    - assets/fonts/

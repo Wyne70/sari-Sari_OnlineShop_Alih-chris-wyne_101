@@ -1,0 +1,8 @@
+# .gitignore
+.env
+*.env
+.DS_Store
+build/
+.dart_tool/
+.pub/
+*.lock

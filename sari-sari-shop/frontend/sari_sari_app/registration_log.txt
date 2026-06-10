@@ -1,0 +1,73 @@
+Launching lib/main.dart on Linux in debug mode...
+Building Linux application...                                   
+✓ Built build/linux/x64/debug/bundle/sari_sari_app
+Syncing files to device Linux...                                   178ms
+
+Flutter run key commands.
+r Hot reload. 🔥🔥🔥
+R Hot restart.
+h List all available interactive commands.
+d Detach (terminate "flutter run" but leave application running).
+c Clear the screen
+q Quit (terminate the application on the device).
+
+A Dart VM Service on Linux is available at: http://127.0.0.1:39061/Lt31FQCOMRU=/
+The Flutter DevTools debugger and profiler on Linux is available at: http://127.0.0.1:9103?uri=http://127.0.0.1:39061/Lt31FQCOMRU=/
+
+══╡ EXCEPTION CAUGHT BY FOUNDATION LIBRARY ╞════════════════════════════════════════════════════════
+The following assertion was thrown while dispatching notifications for NotificationProvider:
+setState() or markNeedsBuild() called during build.
+This _InheritedProviderScope<NotificationProvider?> widget cannot be marked as needing to build
+because the framework is already in the process of building widgets. A widget can be marked as
+needing to be built during the build phase only if one of its ancestors is currently building. This
+exception is allowed because the framework builds parent widgets before children, which means a
+dirty descendant will always be built. Otherwise, the framework might not visit this widget during
+this build phase.
+The widget on which setState() or markNeedsBuild() was called was:
+  _InheritedProviderScope<NotificationProvider?>
+The widget which was currently being built when the offending call was made was:
+  Consumer<AuthProvider>
+
+When the exception was thrown, this was the stack:
+#0      Element.markNeedsBuild.<anonymous closure> (package:flutter/src/widgets/framework.dart:5279:9)
+#1      Element.markNeedsBuild (package:flutter/src/widgets/framework.dart:5291:6)
+#2      _InheritedProviderScopeElement.markNeedsNotifyDependents (package:provider/src/inherited_provider.dart:590:5)
+#3      ChangeNotifier.notifyListeners (package:flutter/src/foundation/change_notifier.dart:435:24)
+#4      NotificationProvider._safeNotify (package:sari_sari_app/providers/notification_provider.dart:160:13)
+#5      NotificationProvider.loadNotifications (package:sari_sari_app/providers/notification_provider.dart:23:5)
+#6      NotificationProvider.setUserId (package:sari_sari_app/providers/notification_provider.dart:17:5)
+#7      MyApp.build.<anonymous closure> (package:sari_sari_app/main.dart:66:34)
+#8      Consumer.buildWithChild (package:provider/src/consumer.dart:179:19)
+#9      SingleChildStatelessWidget.build (package:nested/nested.dart:259:41)
+#10     StatelessElement.build (package:flutter/src/widgets/framework.dart:5791:49)
+#11     SingleChildStatelessElement.build (package:nested/nested.dart:279:18)
+#12     ComponentElement.performRebuild (package:flutter/src/widgets/framework.dart:5723:15)
+#13     Element.rebuild (package:flutter/src/widgets/framework.dart:5435:7)
+#14     BuildScope._tryRebuild (package:flutter/src/widgets/framework.dart:2695:15)
+#15     BuildScope._flushDirtyElements (package:flutter/src/widgets/framework.dart:2752:11)
+#16     BuildOwner.buildScope (package:flutter/src/widgets/framework.dart:3056:18)
+#17     WidgetsBinding.drawFrame (package:flutter/src/widgets/binding.dart:1259:21)
+#18     RendererBinding._handlePersistentFrameCallback (package:flutter/src/rendering/binding.dart:495:5)
+#19     SchedulerBinding._invokeFrameCallback (package:flutter/src/scheduler/binding.dart:1434:15)
+#20     SchedulerBinding.handleDrawFrame (package:flutter/src/scheduler/binding.dart:1347:9)
+#21     SchedulerBinding._handleDrawFrame (package:flutter/src/scheduler/binding.dart:1200:5)
+#22     _invoke (dart:ui/hooks.dart:330:13)
+#23     PlatformDispatcher._drawFrame (dart:ui/platform_dispatcher.dart:444:5)
+#24     _drawFrame (dart:ui/hooks.dart:302:31)
+
+The NotificationProvider sending notification was:
+  Instance of 'NotificationProvider'
+════════════════════════════════════════════════════════════════════════════════════════════════════
+
+Another exception was thrown: setState() or markNeedsBuild() called during build.
+Another exception was thrown: setState() or markNeedsBuild() called during build.
+Another exception was thrown: setState() or markNeedsBuild() called during build.
+Another exception was thrown: setState() or markNeedsBuild() called during build.
+Another exception was thrown: Controller's length property (4) does not match the number of tabs (3) present in TabBar's tabs property.
+Wishlist loaded: 0 items
+Another exception was thrown: Controller's length property (4) does not match the number of children (3) present in TabBarView's children property.
+Another exception was thrown: Controller's length property (4) does not match the number of tabs (3) present in TabBar's tabs property.
+Another exception was thrown: setState() or markNeedsBuild() called during build.
+Another exception was thrown: setState() or markNeedsBuild() called during build.
+Another exception was thrown: setState() or markNeedsBuild() called during build.
+Lost connection to device.

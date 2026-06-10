@@ -1,0 +1,16 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "SariSari Shop Database",
+      "Group": "Production",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "sari_sari_shop",
+      "Username": "sari_admin",
+      "UseSSHTunnel": 0,
+      "TunnelPort": "22",
+      "TunnelAuthentication": 0,
+      "TunnelHost": ""
+    }
+  }
+}

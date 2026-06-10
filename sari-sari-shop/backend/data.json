@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": "bfd6c076-1943-440a-a43b-291a129027dc",
+      "email": "ambutong@gmail.com",
+      "password_hash": "$2b$10$hv1uWgNRualP0ddtBKE9TuBr04wzgyGqTmqEwHV9sfIcywdCexzIq",
+      "first_name": "alih",
+      "last_name": "marajani",
+      "role": "owner",
+      "phone_number": "971863544",
+      "avatar_url": "",
+      "created_at": "2026-05-31T18:44:39.480Z"
+    },
+    {
+      "id": "5141d459-212f-4a92-95ff-b7675e5687f4",
+      "email": "pornlover@gmail.com",
+      "password_hash": "$2b$10$zi/zWAN9xn9qir.h99BLd.cxzArUP/On/yaWsTzRva9XOyXuIr8Xu",
+      "first_name": "alih",
+      "last_name": "magbanua",
+      "role": "owner",
+      "created_at": "2026-06-01T18:15:29.081Z"
+    }
+  ],
+  "products": []
+}

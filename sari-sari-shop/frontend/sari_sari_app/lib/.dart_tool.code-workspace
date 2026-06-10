@@ -1,0 +1,98 @@
+{
+	"folders": [
+		{
+			"path": "../.dart_tool"
+		},
+		{
+			"path": "../.idea"
+		},
+		{
+			"path": "../android"
+		},
+		{
+			"path": "../assets"
+		},
+		{
+			"path": "../build"
+		},
+		{
+			"path": "../core"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "auth"
+		},
+		{
+			"path": "config"
+		},
+		{
+			"path": "core"
+		},
+		{
+			"path": "database"
+		},
+		{
+			"path": "owner"
+		},
+		{
+			"path": "providers"
+		},
+		{
+			"path": "screens"
+		},
+		{
+			"path": "screens/auth"
+		},
+		{
+			"path": "screens/customer"
+		},
+		{
+			"path": "screens/owner"
+		},
+		{
+			"path": "screens/owner/banners"
+		},
+		{
+			"path": "screens/owner/customers"
+		},
+		{
+			"path": "screens/owner/products"
+		},
+		{
+			"path": "screens/owner/settings"
+		},
+		{
+			"path": "screens/theme"
+		},
+		{
+			"path": "services"
+		},
+		{
+			"path": "services/offline"
+		},
+		{
+			"path": "theme"
+		},
+		{
+			"path": "widgets"
+		},
+		{
+			"path": "../linux"
+		},
+		{
+			"path": "../providers"
+		},
+		{
+			"path": "../test"
+		},
+		{
+			"path": "../theme"
+		},
+		{
+			"path": "../web"
+		}
+	],
+	"settings": {}
+}
